@@ -22,4 +22,4 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.closest(".alert")?.remove();
     });
   });
-});
+})
